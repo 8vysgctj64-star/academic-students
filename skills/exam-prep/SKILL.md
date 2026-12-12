@@ -1,6 +1,6 @@
 ---
 name: exam-prep
-description: "Turn past exams and course material into an exam-prep kit: a topic map (what was examined how often, for how many points, what is in the syllabus but never examined), new practice questions with full solutions, Anki flashcards, a seeded mock exam under course conditions, a formula sheet within the allowed page limit, and spaced-repetition review dates for study-planner. Use whenever a student mentions an upcoming exam or past exams, in Hebrew or English: \"יש לי מבחן\", \"מבחנים קודמים\", \"מועד א\", \"מועד ב\", \"תכין לי מבחן דמה\", \"דף נוסחאות\", \"כרטיסיות\", \"מה חשוב למבחן\", \"past exams\", \"mock exam\", \"formula sheet\", \"flashcards\", \"what to study for the final\". Also use when a folder named exams/ or files named moed/מועד are handed over. Do NOT use for a single homework question or an assignment with a due date (assignment-coach), for summarising lectures (lecture-notes), or for building a calendar of deadlines (study-planner, which this skill feeds)."
+description: "Turn past exams and course material into an exam-prep kit: a topic map (what was examined how often, for how many points, what is in the syllabus but never examined), new practice questions with full solutions, Anki flashcards, a seeded mock exam under course conditions, a formula sheet within the allowed page limit, and spaced-repetition review dates for study-planner. Use whenever a student mentions an upcoming exam or past exams,  English:, \"past exams\", \"mock exam\", \"formula sheet\", \"flashcards\", \"what to study for the final\". Also use when a folder named exams/ or files named moed/מועד are handed over. Do NOT use for a single homework question or an assignment with a due date (assignment-coach), for summarising lectures (lecture-notes), or for building a calendar of deadlines (study-planner, which this skill feeds)."
 license: MIT
 ---
 
@@ -15,17 +15,15 @@ Full solutions are the point here.
 The one thing it never does is claim that a question "will be on the exam": it reports frequency, nothing more.
 
 ## When this triggers
-
-- Hebrew: "יש לי מבחן בעוד שבועיים", "הנה מבחנים קודמים", "מועד א' של שנה שעברה", "תכין לי מבחן דמה",
-  "תכין לי דף נוסחאות", "תעשה לי כרטיסיות", "מה הנושאים הכי חשובים למבחן", "תבדוק את הפתרון שלי למבחן".
+".
 - English: "here are the past exams", "make me a mock exam", "formula sheet, one page", "flashcards for the
   final", "what should I focus on", "grade my attempt at the 2023 exam".
 - A folder `exams/`, `exams/past/` (what `moodle-sync` writes), or files whose names contain `exam`, `test`,
-  `מבחן`, `בוחן`, `מועד`.
+  `, `
 
 Near-misses that belong elsewhere:
 
-- One homework question, an assignment with a deadline, "תפתור לי את שאלה 3 בתרגיל" → `assignment-coach`.
+- One homework question, an assignment with a deadline," → `assignment-coach`.
   The difference is submission: homework is graded work, exam practice is not.
 - "Summarise lecture 7", slides, a recording → `lecture-notes`.
 - "When are my deadlines", "build my week" → `study-planner`. This skill hands it `review-dates.json`, it does
